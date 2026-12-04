@@ -1,3 +1,8 @@
+Version 0.0.9
+Date: 2026.12.04
+  About:
+    - Updated for compatibility with Factorio 2.1 release. Nothing else changed.
+----------------------------------------
 Version 0.0.8
 Date: 2024.10.25
   About:

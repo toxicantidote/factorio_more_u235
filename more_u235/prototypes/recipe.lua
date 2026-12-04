@@ -11,7 +11,7 @@ data:extend(
 			name = "uranium-processing",
 			energy_required = 18,
 			enabled = false,
-			category = "centrifuging",
+			categories = {"centrifuging"},
 			ingredients =
                 {
                     {type = "item", name = "uranium-ore", amount = 10}
@@ -31,7 +31,7 @@ data:extend(
 			name = "kovarex-enrichment-process",
 			energy_required = 90,
 			enabled = false,
-			category = "centrifuging",
+			categories = {"centrifuging"},
 			ingredients = 
                 {
                     {type = "item", name = "uranium-235", amount = 40},
